@@ -11,5 +11,16 @@
   },
   "description": "Lightweight cross-platform viewer and installer for APK/XAPK/APKM/APKS files.",
   "homepage": "https://github.com/huanfeng/ApkInfoPlus",
-  "license": "MIT"
+  "license": "MIT",
+  "pre_install": [
+    "if (!(Test-Path \"$persist_dir\\config.toml\")) {",
+    "    $old = \"$env:APPDATA\\apkinfoplus\\config.toml\"",
+    "    if (Test-Path $old) { Copy-Item $old \"$dir\\config.toml\" }",
+    "    else { New-Item \"$dir\\config.toml\" -ItemType File | Out-Null }",
+    "}"
+  ],
+  "persist": [
+    "config.toml",
+    "data"
+  ]
 }
