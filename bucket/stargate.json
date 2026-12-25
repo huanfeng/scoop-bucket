@@ -1,12 +1,12 @@
 {
-  "version": "0.2.2",
+  "version": "0.2.3",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/huanfeng/StarGate/releases/download/v0.2.2/stargate-0.2.2-windows-x86_64.zip",
+      "url": "https://github.com/huanfeng/StarGate/releases/download/v0.2.3/stargate-0.2.3-windows-x86_64.zip",
       "bin": [
         "stargate.exe"
       ],
-      "hash": "9e1510ad9ecbe59c9f2d827f3e286227c843c08aa5c4df6406ca476ffbf773fc"
+      "hash": "ba3d17f693a899a6a34bb309ae5626518b860f0f5fcb881f01464ba73a392693"
     }
   },
   "description": "Transparent proxy gateway manager with a web UI, Xray-based, for home networks",
