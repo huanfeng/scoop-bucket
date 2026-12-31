@@ -1,5 +1,5 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Backup and mirror tool with a web UI and tray icon; stores to local disks, SFTP, SMB, WebDAV or S3",
     "homepage": "https://github.com/huanfeng/StarFileSync",
     "license": "MIT",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/huanfeng/StarFileSync/releases/download/v0.1.0/starfilesync-0.1.0-windows-x86_64.zip",
-            "hash": "cf4e70ba062327ee0c462368f775a28ef35125aed137fec13321dc8394e234de"
+            "url": "https://github.com/huanfeng/StarFileSync/releases/download/v0.1.1/starfilesync-0.1.1-windows-x86_64.zip",
+            "hash": "40ae28e8d2048001a50d3a3e6bdb1e3bbdc5d75c59261f371d2314a564bbe878"
         }
     },
     "bin": [
